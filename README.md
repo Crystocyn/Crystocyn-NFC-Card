@@ -10,3 +10,7 @@ D1 - C2296 - $0.0296
 R1 - C23182 - $0.003
 U1 - C710403 - $1.1002
 Total - $1.15
+
+## Screenshots:
+![Schematic](Schematic.png)
+![PCB](PCB.png)
